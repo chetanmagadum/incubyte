@@ -1,0 +1,1 @@
+Capture actual screenshots from the running application and add them here before submission. Do not use mock screenshots.

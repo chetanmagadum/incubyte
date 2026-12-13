@@ -1,0 +1,3 @@
+Test report placeholder
+
+Run `npm test` from the repository root and replace this file with the actual command output. No test result is claimed until the suite has been executed in your environment.

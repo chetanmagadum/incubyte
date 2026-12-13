@@ -1,0 +1,13 @@
+{
+  "name": "event-ticket-booking-system",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace backend\" \"npm run dev --workspace frontend\"",
+    "test": "npm run test --workspace backend",
+    "test:coverage": "npm run test:coverage --workspace backend",
+    "build": "npm run build --workspace frontend"
+  },
+  "devDependencies": { "concurrently": "^9.1.2" }
+}

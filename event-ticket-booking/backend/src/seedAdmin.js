@@ -1,0 +1,10 @@
+import 'dotenv/config';
+import bcrypt from 'bcryptjs';
+import { db } from './db.js';
+const name=process.env.ADMIN_NAME||'Event Admin';
+const email=(process.env.ADMIN_EMAIL||'admin@example.com').toLowerCase();
+const password=process.env.ADMIN_PASSWORD;
+if(!password || password.length<8) throw new Error('Set ADMIN_PASSWORD (at least 8 characters) in backend environment');
+const hash=await bcrypt.hash(password,12);
+db.prepare("INSERT INTO users(name,email,password_hash,role) VALUES(?,?,?,'admin') ON CONFLICT(email) DO UPDATE SET name=excluded.name,password_hash=excluded.password_hash,role='admin'").run(name,email,hash);
+console.log(`Admin account ready: ${email}`);

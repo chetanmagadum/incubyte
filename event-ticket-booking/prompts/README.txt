@@ -1,0 +1,1 @@
+MANDATORY: Replace this note with the complete, unedited export of every ChatGPT session used for this assessment. The assessment explicitly prohibits summarised or edited chat history. Export/copy the original transcript from ChatGPT and retain its original format (.md, .json, .jsonl, or .txt).
