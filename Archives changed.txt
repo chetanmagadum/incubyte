@@ -1,2 +1,0 @@
-These archives were re-packed, with names that tools run or load by themselves changed, such as .git to _.git. File contents are unchanged:
-- ticket-booking.zip
